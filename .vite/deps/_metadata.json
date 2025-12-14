@@ -1,0 +1,52 @@
+{
+  "hash": "fcd6e456",
+  "configHash": "6814c656",
+  "lockfileHash": "d122a529",
+  "browserHash": "b6416bb3",
+  "optimized": {
+    "react/jsx-dev-runtime": {
+      "src": "../../node_modules/.pnpm/react@19.2.3/node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "7a57a194",
+      "needsInterop": true
+    },
+    "react": {
+      "src": "../../node_modules/.pnpm/react@19.2.3/node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "9f908fef",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/.pnpm/react-dom@19.2.3_react@19.2.3/node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "46fd8698",
+      "needsInterop": true
+    },
+    "@mcp-b/global": {
+      "src": "../../node_modules/.pnpm/@mcp-b+global@1.2.1_@modelcontextprotocol+sdk@1.24.3_zod@4.1.13_/node_modules/@mcp-b/global/dist/index.js",
+      "file": "@mcp-b_global.js",
+      "fileHash": "43baaab2",
+      "needsInterop": false
+    },
+    "@mcp-b/embedded-agent/web-component": {
+      "src": "../../node_modules/.pnpm/@mcp-b+embedded-agent@1.2.5-beta.1_@types+react-dom@19.2.3_@types+react@19.2.7__@types+_687367ad0b3b55278e9b2abb369e35ec/node_modules/@mcp-b/embedded-agent/dist/web-component.js",
+      "file": "@mcp-b_embedded-agent_web-component.js",
+      "fileHash": "2843b701",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-P7CVX4US": {
+      "file": "chunk-P7CVX4US.js"
+    },
+    "chunk-2ZKDXOHE": {
+      "file": "chunk-2ZKDXOHE.js"
+    },
+    "chunk-QJK7Q2E4": {
+      "file": "chunk-QJK7Q2E4.js"
+    },
+    "chunk-G3PMV62Z": {
+      "file": "chunk-G3PMV62Z.js"
+    }
+  }
+}
